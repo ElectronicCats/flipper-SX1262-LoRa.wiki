@@ -8,6 +8,7 @@ This plug-in includes functionalities for working with LoRa radio communication 
 * Electronic Cats Flipper Addon "subGHz-LoRa"
 ![image](https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/addonsubghz.png)
 * Unleashed Firmware Installed on Flipper (Tested on unlshd-071e)
+![image](https://github.com/ElectronicCats/flipper-rs485modbus/assets/156373864/040a7682-1d94-4c2a-9b79-d2c5304684cd)
 
 # Menus description
 
