@@ -1,8 +1,12 @@
-# Flipper-SX1262-LoRa
-
-# Welcome to the flipper-SX1262-LoRa wiki!
+**Welcome to the Flipper SX1262 LoRa wiki!**
 
 This plug-in includes functionalities for working with LoRa radio communication signals. Now you can interact with LoRa transmissions using the Flipper Zero pocket device, basic tasks such as sniffing and injection are available, making it easy to perform activities such as analysis, error detection and configuration of new peripherals to the network.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/addonsubghz.png" width=600>
+</p>
+
+This wiki will focus on the Flipper App, if you want to learn more about the board itself visit [**Flipper Add-On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 
 # Requirements
 * Electronic Cats Flipper Addon "subGHz-LoRa"
