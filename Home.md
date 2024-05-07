@@ -1,6 +1,6 @@
 **Welcome to the Flipper SX1262 LoRa wiki!**
 
-This plug-in includes functionalities for working with LoRa radio communication signals. Now you can interact with LoRa transmissions using the Flipper Zero pocket device, basic tasks such as sniffing and injection are available, making it easy to perform activities such as analysis, error detection and configuration of new peripherals to the network.
+This app includes functionalities for working with LoRa radio communication signals. Now you can interact with LoRa transmissions using the Flipper Zero pocket device, basic tasks such as sniffing and injection are available, making it easy to perform activities such as analysis, error detection and configuration of new peripherals to the network.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-SX1262-LoRa/blob/main/assets/addonsubghz.png" width=600>
