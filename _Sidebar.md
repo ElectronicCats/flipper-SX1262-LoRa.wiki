@@ -6,18 +6,22 @@
 
 ***
 # [**Understanding Flipper LoRa Relay app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app)
-  * [**LoRa Relay -Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#settings)
-  * [**LoRa Relay -Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#settings)
-
+  * [**LoRa Relay - Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#settings)
+  * [**LoRa Relay - Sniffer**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#sniffer)
+  * [**LoRa Relay - Sedner**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#sender)
 
 ***
 
-# [**First Steps Flipper SX1262 LoRa**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-SX1262-LoRa)
-  * [**Requirements**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-SX1262-LoRa#requirements)
-  * [**Install the LoRa Relay Flipper app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-SX1262-LoRa#install-the-lora-relay-flipper-app)
+# [**First Steps Flipper SX1262 LoRa**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-SX1262-LoRa)
+  * [**Requirements**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-SX1262-LoRa#requirements)
+  * [**Installation steps**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-SX1262-LoRa#installation-steps)
+
+***
 
 # [**Examples**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples)
   * [**Sniff**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples#sniff)
   * [**Send**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples#send)
+
+***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/4.-FAQs)
