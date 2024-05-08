@@ -5,13 +5,16 @@
 # [**Home**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki)
 
 ***
+# [**Understanding Flipper LoRa Relay app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app)
+  * [**LoRa Relay -Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#settings)
+  * [**LoRa Relay -Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app#settings)
+
+
+***
 
 # [**First Steps Flipper SX1262 LoRa**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-SX1262-LoRa)
   * [**Requirements**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-SX1262-LoRa#requirements)
   * [**Install the LoRa Relay Flipper app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-SX1262-LoRa#install-the-lora-relay-flipper-app)
-
-# [**Understanding Flipper LoRa Relay app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app)
-  * [**LoRa Relay Menus**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#lora-relay)
 
 # [**Examples**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples)
   * [**Sniff**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples#sniff)
