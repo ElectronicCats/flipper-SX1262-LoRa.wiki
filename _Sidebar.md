@@ -12,9 +12,9 @@
 
 ***
 
-# [**First Steps Flipper SX1262 LoRa**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-SX1262-LoRa)
-  * [**Requirements**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-SX1262-LoRa#requirements)
-  * [**Installation steps**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-SX1262-LoRa#installation-steps)
+# [**First Steps Flipper LoRa Relay app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-LoRa-Relay-app)
+  * [**Requirements**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-LoRa-Relay-app#requirements)
+  * [**Installation steps**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-First-Steps-Flipper-LoRa-Relay-app#installation-steps)
 
 ***
 
