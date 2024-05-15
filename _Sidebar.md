@@ -13,9 +13,9 @@
 ***
 
 # [**Understanding Flipper LoRa Relay app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app)
-  * [**LoRa Relay - Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#settings)
-  * [**LoRa Relay - Sniffer**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#sniffer)
-  * [**LoRa Relay - Sender**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#sender)
+  * [**LoRa Relay — Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#settings)
+  * [**LoRa Relay — Sniffer**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#sniffer)
+  * [**LoRa Relay — Sender**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#sender)
 
 ***
 
