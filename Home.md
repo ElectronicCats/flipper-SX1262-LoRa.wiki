@@ -11,7 +11,7 @@ Making it easy to perform activities such as analysis, error detection and confi
 This wiki will focus on the Flipper App, if you want to learn more about the board itself visit [**Flipper Add-On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 
 <div align="center">
- <a href="https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-Understanding-Flipper-LoRa-Relay-app">
+ <a href="https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/1.-First-Steps-Flipper-LoRa-Relay-app">
   Next page →
  </a>
 </div>
