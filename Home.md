@@ -1,4 +1,4 @@
-**Welcome to the Flipper SX1262 LoRa wiki!**
+**Welcome to the Flipper SX1262 LoRa App wiki!**
 
 This app includes functionalities for working with LoRa radio communication signals. Now you can interact with LoRa transmissions using the Flipper Zero pocket device, basic tasks such as sniffing and injection are available. 
 
