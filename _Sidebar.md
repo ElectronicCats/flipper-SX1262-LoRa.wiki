@@ -24,6 +24,7 @@
 # [**Examples**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples)
   * [**Sniff**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples#sniff)
   * [**Send**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples#send)
+  * [**Meshtastic**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/3.-Examples#meshtastic)
 
 ***
 
