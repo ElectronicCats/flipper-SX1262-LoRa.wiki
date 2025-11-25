@@ -13,10 +13,11 @@
 ***
 
 # [**Understanding Flipper LoRa Relay app**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app)
-  * [**LoRa Relay — Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#settings)
-  * [**LoRa Relay — Sniffer**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#sniffer)
-  * [**LoRa Relay — Transmitter**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#transmitter)
-  * [**LoRa Relay — Send LoRa byte**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#send-lora-byte)
+  * [**Settings**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#settings)
+  * [**Meshtastic**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#meshtastic)
+  * [**Sniffer**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#sniffer)
+  * [**Transmitter**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#transmitter)
+  * [**Send LoRa byte**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#send-lora-byte)
   * [**Linker Sub-GHz**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki/2.-Understanding-Flipper-LoRa-Relay-app#linker-sub-ghz)
 
 ***
